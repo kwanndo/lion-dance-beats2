@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Lion Dance Beats" />
+  <meta name="theme-color" content="#2a1255" />
+  <title>Lion Dance Beats</title>
+  <link rel="stylesheet" href="game.css?v=7" />
+  <meta name="ext-resource-dependency" content="uploads/loadinggame_background.jpg" data-resource-id="loadBg" />
+  <meta name="ext-resource-dependency" content="uploads/loadinggame_loadingbar0_.png" data-resource-id="loadBar0" />
+  <meta name="ext-resource-dependency" content="uploads/loadinggame_loadingbar50_.png" data-resource-id="loadBar50" />
+  <meta name="ext-resource-dependency" content="uploads/loadinggame_loadingbar100_.png" data-resource-id="loadBar100" />
+  <meta name="ext-resource-dependency" content="uploads/homepage_background2.jpg" data-resource-id="homeBg" />
+  <meta name="ext-resource-dependency" content="uploads/homepage_liondance.png" data-resource-id="homeLion" />
+  <meta name="ext-resource-dependency" content="uploads/homepage_beats.png" data-resource-id="homeBeats" />
+  <meta name="ext-resource-dependency" content="uploads/homepage_play.png" data-resource-id="homePlay" />
+  <meta name="ext-resource-dependency" content="uploads/homepage_playclick.png" data-resource-id="homePlayClick" />
+  <meta name="ext-resource-dependency" content="uploads/dailylogin_background.jpg" data-resource-id="dlBg" />
+  <meta name="ext-resource-dependency" content="uploads/dailylogin_dailyloginbar.png" data-resource-id="dlBar" />
+  <meta name="ext-resource-dependency" content="uploads/dailylogin_coin.png" data-resource-id="dlCoin" />
+  <meta name="ext-resource-dependency" content="uploads/dailylogin_life.png" data-resource-id="dlLife" />
+  <meta name="ext-resource-dependency" content="uploads/dailylogin_coinclaim.png" data-resource-id="dlCoinClaim" />
+  <meta name="ext-resource-dependency" content="uploads/dailylogin_lifeclaim.png" data-resource-id="dlLifeClaim" />
+  <meta name="ext-resource-dependency" content="uploads/dailylogin_tick.png" data-resource-id="dlTick" />
+  <meta name="ext-resource-dependency" content="uploads/dailylogin_claimbutton.png" data-resource-id="dlClaim" />
+  <meta name="ext-resource-dependency" content="assets/mainmenu_background.jpg" data-resource-id="mmBg" />
+  <meta name="ext-resource-dependency" content="assets/mainmenu_racemodebutton.png" data-resource-id="mmRace" />
+  <meta name="ext-resource-dependency" content="assets/mainmenu_racemodebuttonclick.png" data-resource-id="mmRaceClick" />
+  <meta name="ext-resource-dependency" content="assets/mainmenu_teammodebutton.png" data-resource-id="mmTeam" />
+  <meta name="ext-resource-dependency" content="assets/mainmenu_teammodebuttonclick.png" data-resource-id="mmTeamClick" />
+  <meta name="ext-resource-dependency" content="assets/levelsline1_background.jpg" data-resource-id="lvBg" />
+  <meta name="ext-resource-dependency" content="assets/levelsline_line.png" data-resource-id="lvLine" />
+  <meta name="ext-resource-dependency" content="assets/levelsline_levelplaying_up.png" data-resource-id="lvPlaying" />
+  <meta name="ext-resource-dependency" content="assets/levelsline_levelplayed_3starsup.png" data-resource-id="lvDone3" />
+  <meta name="ext-resource-dependency" content="assets/levelsline_levelplayed_2starsup.png" data-resource-id="lvDone2" />
+  <meta name="ext-resource-dependency" content="assets/levelsline_levelplayed_1starup.png" data-resource-id="lvDone1" />
+  <meta name="ext-resource-dependency" content="assets/levelsline_lock_up.png" data-resource-id="lvLock" />
+  <meta name="ext-resource-dependency" content="assets/levelsline_staricon.png" data-resource-id="lvStar" />
+  <meta name="ext-resource-dependency" content="assets/levelsline_coinicon.png" data-resource-id="lvCoin" />
+  <meta name="ext-resource-dependency" content="assets/levelsline_lifeicon.png" data-resource-id="lvLife" />
+  <meta name="ext-resource-dependency" content="assets/levelsline_trophyicon.png" data-resource-id="lvTrophy" />
+  <meta name="ext-resource-dependency" content="assets/levelsline_settingicon.png" data-resource-id="lvSetting" />
+  <meta name="ext-resource-dependency" content="assets/startlevelwindow_background.png" data-resource-id="slBg" />
+  <meta name="ext-resource-dependency" content="assets/startlevel1window.png" data-resource-id="slWindow" />
+  <meta name="ext-resource-dependency" content="assets/startlevelwindow_playbutton.png" data-resource-id="slPlay" />
+  <meta name="ext-resource-dependency" content="assets/startlevelwindow_closedbutton.png" data-resource-id="slClose" />
+  <meta name="ext-resource-dependency" content="assets/startlevelwindow_0stars.png" data-resource-id="slStar0" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_racemodedrum_background2.jpg" data-resource-id="gpBg" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_racemodedrum_yellowcentered.png" data-resource-id="noteYellow" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_racemodedrum_yellowcentered_press.png" data-resource-id="noteYellowPress" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_racemodedrum_yellowleft.png" data-resource-id="noteYellowLeft" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_racemodedrum_yellowleft_press.png" data-resource-id="noteYellowLeftPress" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_racemodedrum_purplecentered.png" data-resource-id="notePurple" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_racemodedrum_purplecentered_press.png" data-resource-id="notePurplePress" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_racemodedrum_purpleright.png" data-resource-id="notePurpleRight" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_racemodedrum_purpleright_press.png" data-resource-id="notePurpleRightPress" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_racemodedrum_scorebar_0stars.png" data-resource-id="gpScore0" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_racemodedrum_scorebar_1star.png" data-resource-id="gpScore1" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_racemodedrum_scorebar_2stars.png" data-resource-id="gpScore2" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_racemodedrum_scorebar_3stars.png" data-resource-id="gpScore3" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_racemodedrum_coinicon.png" data-resource-id="gpCoin" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_racemodedrum_lifeicon.png" data-resource-id="gpLife" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_racemodedrum_starsicon.png" data-resource-id="gpStars" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_racemodedrum_settingsicon.png" data-resource-id="gpSettings" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_combox2.png" data-resource-id="combo2" />
+  <meta name="ext-resource-dependency" content="assets/gameplay_combox3.png" data-resource-id="combo3" />
+  <meta name="ext-resource-dependency" content="assets/victorywindow_window.png" data-resource-id="vicWindow" />
+  <meta name="ext-resource-dependency" content="assets/victorywindow_bigstar.png" data-resource-id="vicBigStar" />
+  <meta name="ext-resource-dependency" content="assets/victorywindow_bigstarfull.png" data-resource-id="vicBigStarFull" />
+  <meta name="ext-resource-dependency" content="assets/victorywindow_smallstar.png" data-resource-id="vicSmallStar" />
+  <meta name="ext-resource-dependency" content="assets/victorywindow_smallstarfull.png" data-resource-id="vicSmallStarFull" />
+  <meta name="ext-resource-dependency" content="assets/victorywindow_coinicon.png" data-resource-id="vicCoin" />
+  <meta name="ext-resource-dependency" content="assets/victorywindow_lifeicon.png" data-resource-id="vicLife" />
+  <meta name="ext-resource-dependency" content="assets/victorywindow_gonextbutton.png" data-resource-id="vicNext" />
+  <meta name="ext-resource-dependency" content="assets/victorywindow_replybutton.png" data-resource-id="vicReplay" />
+  <meta name="ext-resource-dependency" content="assets/victorywindow_closedbutton.png" data-resource-id="vicClose" />
+  <meta name="ext-resource-dependency" content="assets/failedwindow_window.png" data-resource-id="failWindow" />
+  <meta name="ext-resource-dependency" content="assets/failedwindow_bigstar.png" data-resource-id="failBigStar" />
+  <meta name="ext-resource-dependency" content="assets/failedwindow_smallstar.png" data-resource-id="failSmallStar" />
+  <meta name="ext-resource-dependency" content="assets/failedwindow_replybutton.png" data-resource-id="failReplay" />
+  <meta name="ext-resource-dependency" content="assets/failedwindow_closedbutton.png" data-resource-id="failClose" />
+  <meta name="ext-resource-dependency" content="assets/failedwindow_coinicon.png" data-resource-id="failCoin" />
+  <meta name="ext-resource-dependency" content="assets/failedwindow_lifeicon.png" data-resource-id="failLife" />
+  <meta name="ext-resource-dependency" content="assets/audio/1.1.mp3" data-resource-id="audio_1_1" />
+  <meta name="ext-resource-dependency" content="assets/audio/1.2.mp3" data-resource-id="audio_1_2" />
+  <meta name="ext-resource-dependency" content="assets/audio/1.3.mp3" data-resource-id="audio_1_3" />
+  <meta name="ext-resource-dependency" content="assets/audio/1.4.mp3" data-resource-id="audio_1_4" />
+  <meta name="ext-resource-dependency" content="assets/audio/1.5.mp3" data-resource-id="audio_1_5" />
+  <meta name="ext-resource-dependency" content="assets/audio/1.6.mp3" data-resource-id="audio_1_6" />
+  <meta name="ext-resource-dependency" content="assets/audio/1.7.mp3" data-resource-id="audio_1_7" />
+  <meta name="ext-resource-dependency" content="assets/audio/1.8.mp3" data-resource-id="audio_1_8" />
+  <meta name="ext-resource-dependency" content="assets/audio/1.9.mp3" data-resource-id="audio_1_9" />
+  <meta name="ext-resource-dependency" content="assets/audio/1.10.mp3" data-resource-id="audio_1_10" />
+  <meta name="ext-resource-dependency" content="assets/audio/1.11.mp3" data-resource-id="audio_1_11" />
+  <meta name="ext-resource-dependency" content="assets/audio/3.1.mp3" data-resource-id="audio_3_1" />
+  <meta name="ext-resource-dependency" content="assets/audio/3.2.mp3" data-resource-id="audio_3_2" />
+  <meta name="ext-resource-dependency" content="assets/audio/3.3.mp3" data-resource-id="audio_3_3" />
+  <meta name="ext-resource-dependency" content="assets/audio/3.4.mp3" data-resource-id="audio_3_4" />
+  <meta name="ext-resource-dependency" content="assets/audio/3.5.mp3" data-resource-id="audio_3_5" />
+  <meta name="ext-resource-dependency" content="assets/audio/3.6.mp3" data-resource-id="audio_3_6" />
+  <meta name="ext-resource-dependency" content="assets/audio/3.7.mp3" data-resource-id="audio_3_7" />
+  <meta name="ext-resource-dependency" content="assets/audio/3.8.mp3" data-resource-id="audio_3_8" />
+  <meta name="ext-resource-dependency" content="assets/audio/3.9.mp3" data-resource-id="audio_3_9" />
+  <meta name="ext-resource-dependency" content="assets/audio/3.10.mp3" data-resource-id="audio_3_10" />
+  <meta name="ext-resource-dependency" content="assets/audio/4.1.mp3" data-resource-id="audio_4_1" />
+  <meta name="ext-resource-dependency" content="assets/audio/4.2.mp3" data-resource-id="audio_4_2" />
+  <meta name="ext-resource-dependency" content="assets/audio/4.3.mp3" data-resource-id="audio_4_3" />
+  <meta name="ext-resource-dependency" content="assets/audio/4.4.mp3" data-resource-id="audio_4_4" />
+  <meta name="ext-resource-dependency" content="assets/audio/4.5.mp3" data-resource-id="audio_4_5" />
+  <meta name="ext-resource-dependency" content="assets/audio/4.6.mp3" data-resource-id="audio_4_6" />
+  <meta name="ext-resource-dependency" content="assets/audio/4.7.mp3" data-resource-id="audio_4_7" />
+  <meta name="ext-resource-dependency" content="assets/audio/4.8.mp3" data-resource-id="audio_4_8" />
+  <meta name="ext-resource-dependency" content="assets/audio/4.9.mp3" data-resource-id="audio_4_9" />
+  <meta name="ext-resource-dependency" content="assets/audio/4.10.mp3" data-resource-id="audio_4_10" />
+  <meta name="ext-resource-dependency" content="assets/audio/5.1.mp3" data-resource-id="audio_5_1" />
+  <meta name="ext-resource-dependency" content="assets/audio/5.2.mp3" data-resource-id="audio_5_2" />
+  <meta name="ext-resource-dependency" content="assets/audio/5.3.mp3" data-resource-id="audio_5_3" />
+  <meta name="ext-resource-dependency" content="assets/audio/5.4.mp3" data-resource-id="audio_5_4" />
+  <meta name="ext-resource-dependency" content="assets/audio/5.5.mp3" data-resource-id="audio_5_5" />
+  <meta name="ext-resource-dependency" content="assets/audio/5.6.mp3" data-resource-id="audio_5_6" />
+  <meta name="ext-resource-dependency" content="assets/audio/5.7.mp3" data-resource-id="audio_5_7" />
+  <meta name="ext-resource-dependency" content="assets/audio/5.8.mp3" data-resource-id="audio_5_8" />
+  <meta name="ext-resource-dependency" content="assets/audio/5.9.mp3" data-resource-id="audio_5_9" />
+  <meta name="ext-resource-dependency" content="assets/audio/6.1.mp3" data-resource-id="audio_6_1" />
+  <meta name="ext-resource-dependency" content="assets/audio/6.2.mp3" data-resource-id="audio_6_2" />
+  <meta name="ext-resource-dependency" content="assets/audio/6.3.mp3" data-resource-id="audio_6_3" />
+  <meta name="ext-resource-dependency" content="assets/audio/6.4.mp3" data-resource-id="audio_6_4" />
+  <meta name="ext-resource-dependency" content="assets/audio/6.5.mp3" data-resource-id="audio_6_5" />
+</head>
+<body>
+  <div id="stage">
+    <div id="game"></div>
+  </div>
+
+  <template id="__bundler_thumbnail">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+      <rect width="400" height="400" fill="#3a1a6e"/>
+      <rect width="400" height="400" fill="url(#g)"/>
+      <defs><radialGradient id="g" cx="50%" cy="40%"><stop offset="0%" stop-color="#6a2db0"/><stop offset="100%" stop-color="#2a1255"/></radialGradient></defs>
+      <ellipse cx="200" cy="230" rx="110" ry="70" fill="#c83a4a" stroke="#e3b94e" stroke-width="8"/>
+      <path d="M90 230 a110 70 0 0 1 220 0 z" fill="#6a86d8"/>
+      <path d="M200 230 a110 70 0 0 1 110 0 z" fill="#e8c46a" transform="translate(0,0)"/>
+      <ellipse cx="200" cy="160" rx="110" ry="34" fill="#f0d28a" stroke="#b8862a" stroke-width="6"/>
+      <text x="200" y="320" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="58" fill="#f6ead0">鼓</text>
+    </svg>
+  </template>
+
+  <div id="rotate-hint">
+    <div class="ico">📱</div>
+    <div style="font-size:26px;font-weight:800;">Rotate your device</div>
+    <div style="font-size:18px;opacity:0.8;max-width:300px;">Lion Dance Beats plays best in landscape — turn your phone sideways!</div>
+  </div>
+
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+  <script type="text/babel" src="tweaks-panel.jsx"></script>
+  <script src="game-charts.js?v=5"></script>
+  <script type="text/babel" src="game-core.jsx"></script>
+  <script type="text/babel" src="game-screens.jsx"></script>
+  <script type="text/babel" src="game-levels.jsx"></script>
+  <script type="text/babel" src="game-play.jsx"></script>
+  <script type="text/babel" src="game-app.jsx"></script>
+</body>
+</html>
